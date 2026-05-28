@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mynam/MlOps/MLOPS-EXPERIMENTS-WITH-MLFLOW/mlruns/0/75efeb344f2745bd811963c04ec7ff93/artifacts
+end_time: 1779892101641
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 75efeb344f2745bd811963c04ec7ff93
+run_name: flawless-mouse-936
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779892016451
+status: 3
+tags: []
+user_id: mynam

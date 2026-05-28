@@ -1,0 +1,9 @@
+artifact_location: mlflow-artifacts:/259859158595702349
+creation_time: 1779899985114
+experiment_id: '259859158595702349'
+last_update_time: 1779900019033
+lifecycle_stage: deleted
+name: mlflow-exp-tracking-2
+tags: {}
+trace_location: null
+workspace: default

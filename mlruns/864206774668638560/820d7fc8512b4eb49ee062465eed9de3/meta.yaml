@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/864206774668638560/820d7fc8512b4eb49ee062465eed9de3/artifacts
+deleted_time: 1779902362592
+end_time: 1779902320911
+entry_point_name: ''
+experiment_id: '864206774668638560'
+lifecycle_stage: deleted
+run_id: 820d7fc8512b4eb49ee062465eed9de3
+run_name: mysterious-duck-463
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779902320245
+status: 4
+tags: []
+user_id: mynam

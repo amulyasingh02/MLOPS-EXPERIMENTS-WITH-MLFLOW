@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/864206774668638560/18543c19cd704669acf9bdde69ae0ba5/artifacts
+end_time: 1779899930195
+entry_point_name: ''
+experiment_id: '864206774668638560'
+lifecycle_stage: active
+run_id: 18543c19cd704669acf9bdde69ae0ba5
+run_name: bustling-donkey-162
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779899927114
+status: 3
+tags: []
+user_id: mynam

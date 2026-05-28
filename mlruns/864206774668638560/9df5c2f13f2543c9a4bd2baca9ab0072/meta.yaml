@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/864206774668638560/9df5c2f13f2543c9a4bd2baca9ab0072/artifacts
+end_time: 1779892292026
+entry_point_name: ''
+experiment_id: '864206774668638560'
+lifecycle_stage: active
+run_id: 9df5c2f13f2543c9a4bd2baca9ab0072
+run_name: entertaining-cod-507
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779892291226
+status: 3
+tags: []
+user_id: mynam

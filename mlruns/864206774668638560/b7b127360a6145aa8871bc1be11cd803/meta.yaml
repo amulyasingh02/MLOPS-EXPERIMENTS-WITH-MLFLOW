@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/864206774668638560/b7b127360a6145aa8871bc1be11cd803/artifacts
+deleted_time: 1779902362585
+end_time: 1779902283125
+entry_point_name: ''
+experiment_id: '864206774668638560'
+lifecycle_stage: deleted
+run_id: b7b127360a6145aa8871bc1be11cd803
+run_name: charming-fish-14
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779902282294
+status: 4
+tags: []
+user_id: mynam

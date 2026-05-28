@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/864206774668638560/d9c8e65ffea545d9bb74badb521daedc/artifacts
+end_time: 1779902381696
+entry_point_name: ''
+experiment_id: '864206774668638560'
+lifecycle_stage: active
+run_id: d9c8e65ffea545d9bb74badb521daedc
+run_name: efficient-crow-12
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779902366614
+status: 3
+tags: []
+user_id: mynam

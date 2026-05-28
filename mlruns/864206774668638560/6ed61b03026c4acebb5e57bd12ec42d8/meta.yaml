@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/864206774668638560/6ed61b03026c4acebb5e57bd12ec42d8/artifacts
+end_time: 1779903677279
+entry_point_name: ''
+experiment_id: '864206774668638560'
+lifecycle_stage: active
+run_id: 6ed61b03026c4acebb5e57bd12ec42d8
+run_name: luminous-sloth-111
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779903662721
+status: 3
+tags: []
+user_id: amulyasingh02
